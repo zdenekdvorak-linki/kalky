@@ -1215,6 +1215,34 @@
       "label": "akci zařazuje do města (to schedule an event (in a city))",
       "probe": "Akci pořádá Hobby výstaviště a do Kroměříže ji zařazuje pravidelně.",
       "counter": "Tuto položku zařazuje do kategorie nářadí."
+    },
+    {
+      "key": "6 hodin zapnuto a 18 vypnuto",
+      "rx": "\\b\\d+\\s*(?:hodin\\w*|h)\\s+zapnut\\w*\\s*(?:a|,|/)\\s*\\d+\\s*(?:(?:hodin\\w*|h)\\s+)?vypnut",
+      "label": "6 hodin zapnuto a 18 vypnuto (on a timer: 6 hours on, 18 hours off)",
+      "probe": "Světla řídí časovač v režimu 6 hodin zapnuto a 18 vypnuto.",
+      "counter": "Světlo nechte 6 hodin zapnuté a potom ho vypněte."
+    },
+    {
+      "key": "LED v teplé bílé",
+      "rx": "\\bLED(?:\\s+diod\\w*|ek)?\\s+v\\s+(?:teplé|studené|neutrální)\\s+bílé\\b(?!\\s+(?:barvě|variantě|verzi|provedení))",
+      "label": "LED v teplé bílé (140 LEDs in warm white)",
+      "probe": "Koule má 140 jemně blikajících LED v teplé bílé.",
+      "counter": "Řetěz s LED v teplé bílé barvě koupíte i v železářství."
+    },
+    {
+      "key": "světla s 8 funkcemi",
+      "rx": "\\b(?:LED|girland\\w*|světeln\\w+\\s+(?:řetěz|závěs)\\w*)\\b[^.!?]{0,60}\\b\\d+\\s+funkc(?:í|emi|e)\\b",
+      "label": "světla s 8 funkcemi (string lights with 8 functions)",
+      "probe": "Pět girland dohromady má 336 LED, 8 funkcí a časovač.",
+      "counter": "Kuchyňský robot za 3 990 Kč nabízí 8 funkcí."
+    },
+    {
+      "key": "doplnit energii akumulátoru přes USB",
+      "rx": "\\b(?:energii|akumulátor\\w*)\\b[^.!?]{0,30}\\bdopln(?:íte|íme|it|í)\\s+(?:přes\\s+(?:USB|kabel|port|konektor)|vstupem|konektorem|portem|kabelem)",
+      "label": "doplnit energii akumulátoru přes USB (top up the battery via USB-C)",
+      "probe": "Jas ztlumíte a energii doplníte přes USB-C.",
+      "counter": "Energii doplníte přes den lehkou svačinou."
     }
   ],
   "generic": {

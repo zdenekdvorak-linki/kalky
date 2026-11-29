@@ -355,4 +355,12 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „akci zařazuje do města" (z „to schedule an event (in a city)") → **„akci tu pořádá / koná se tu pravidelně"**
 
+- „6 hodin zapnuto a 18 vypnuto" (z „on a timer: 6 hours on, 18 hours off") → **„časovač, který nechá světla 6 hodin svítit a na 18 hodin zhasne"**
+
+- „LED v teplé bílé" (z „140 LEDs in warm white") → **„140 teple bílých LED"**
+
+- „světla s 8 funkcemi" (z „string lights with 8 functions") → **„8 světelných režimů"**
+
+- „doplnit energii akumulátoru přes USB" (z „top up the battery via USB-C") → **„dobijete přes USB-C"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.

@@ -210,6 +210,18 @@
       "fix": "konali sa / uskutočnili sa (české „ročníky proběhly“, 2026-11-27)",
       "probe": "Predchádzajúce ročníky prebehli 26. – 28. 10. 2024 na tom istom výstavisku.",
       "counter": "Mačka prebehla cez cestu pred výstaviskom."
+    },
+    {
+      "rx": "\\bovládne(?:te|š|me)?\\s+(?:ich\\s+|ju\\s+|ho\\s+|to\\s+)?(?:z\\s+(?:mobilu|telefónu|aplikácie|počítača)|cez\\s|s\\s+Alex|tlačidl|hlasom|na\\s+diaľku)",
+      "fix": "ovládate (české „ovládnete z mobilu“; slovenské ovládnuť = zmocniť sa, naučiť sa, 2026-11-27)",
+      "probe": "Všetkých šesť ovládnete z telefónu.",
+      "counter": "Všetkých šesť ovládate z telefónu."
+    },
+    {
+      "rx": "\\bzapojí(?:te|š|me)?\\s+(?:\\w+\\s+){0,2}do\\s+(?:systému|štandardu|ekosystému|Matter|Google\\s+Home|Apple\\s+Home|Home\\s?Kitu)",
+      "fix": "pripojíte k systému / pripojíte cez Matter (české „zapojíte do systému“, 2026-11-27)",
+      "probe": "Twinkly zapojíte do systému Homey, k Alexe aj ku Google Home.",
+      "counter": "Na jeden zdroj zapojíte až desať balení."
     }
   ]
 }
