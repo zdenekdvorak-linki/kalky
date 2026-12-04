@@ -379,4 +379,6 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „Kolik X vydrží, závisí na Y (tázací věta jako podmět)" (z „How much X can hold depends on Y / How long X lasts depends on Y") → **„podmětem je podstatné jméno měřené veličiny: „Nosnost zavěšené skříňky závisí na materiálu zdi“, „Životnost potahu závisí na praní“ (a „unese“ místo „vydrží“, když jde o zátěž)"**
 
+- „od N zákazníků má hodnocení" (z „rated X from N customers") → **„podle N zákazníků má hodnocení / N zákazníků ohodnotilo"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.

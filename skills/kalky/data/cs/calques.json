@@ -1299,6 +1299,13 @@
       "label": "Kolik X vydrží, závisí na Y (tázací věta jako podmět) (How much X can hold depends on Y / How long X lasts depends on Y)",
       "probe": "Kolik zavěšená skříňka vydrží, závisí podle IKEA na materiálu zdi.",
       "counter": "Kolik to stojí, vám řeknou v obchodě."
+    },
+    {
+      "key": "od N zákazníků má hodnocení",
+      "rx": "\\bod\\s+\\d[\\d\\s]*\\s+(zákazník|uživatel)\\w*\\s+(má|mají)\\b[^.]{0,40}hodnocení",
+      "label": "od N zákazníků má hodnocení (rated X from N customers)",
+      "probe": "Od 18 zákazníků má sada hodnocení 4,2 z 5.",
+      "counter": "Od 18 zákazníků má e-shop potvrzenou objednávku."
     }
   ],
   "generic": {
