@@ -10,9 +10,9 @@ startují na 269 dolarech". Gramaticky je to správně, česky to nezní.
 
 | | |
 |---|---|
-| české kalky | 179 |
+| české kalky | 187 |
 | slovenské kalky | 39 |
-| bohemizmy | 43 |
+| bohemizmy | 45 |
 | AI obraty | 11 (posuzují se čtením, strojově jen antiteze) |
 
 Každé pravidlo má větu, kterou regex musí chytit, a většinou i protipříklad,

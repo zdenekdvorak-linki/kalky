@@ -222,6 +222,18 @@
       "fix": "pripojíte k systému / pripojíte cez Matter (české „zapojíte do systému“, 2026-11-27)",
       "probe": "Twinkly zapojíte do systému Homey, k Alexe aj ku Google Home.",
       "counter": "Na jeden zdroj zapojíte až desať balení."
+    },
+    {
+      "rx": "\\bz\\s+(?:rovnakej|tej\\s+istej|tejto|tej\\s+istej\\s+produktovej)\\s+rady\\b",
+      "fix": "z rovnakého radu (produktová séria je „rad“ mužského rodu, „rada“ je dobrá rada; české „ze stejné řady“, 2026-12-01)",
+      "probe": "Po dome mám tri reproduktory Audio z rovnakej rady.",
+      "counter": "Reproduktory sú z rovnakého radu ako Nest Hub."
+    },
+    {
+      "rx": "\\b[oO]dposluch\\w*",
+      "fix": "odpočúvanie (české „odposlech“; funkcia hodiniek, 2026-12-01)",
+      "probe": "Tichý odposluch je v Nemecku dôvod na zákaz.",
+      "counter": "Odpočúvanie by som bez vedomia dieťaťa nepoužíval."
     }
   ]
 }

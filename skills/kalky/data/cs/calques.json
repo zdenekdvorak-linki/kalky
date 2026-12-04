@@ -1243,6 +1243,62 @@
       "label": "doplnit energii akumulátoru přes USB (top up the battery via USB-C)",
       "probe": "Jas ztlumíte a energii doplníte přes USB-C.",
       "counter": "Energii doplníte přes den lehkou svačinou."
+    },
+    {
+      "key": "přihlásit do Wi-Fi",
+      "rx": "přihl[aá]s\\w*\\s+(?:\\w+\\s+)?do\\s+(?:domácí\\s+)?Wi-?Fi",
+      "label": "přihlásit do Wi-Fi (sign in to Wi-Fi)",
+      "probe": "Stačí ji přihlásit do domácí Wi-Fi.",
+      "counter": "Stačí ji připojit k domácí Wi-Fi."
+    },
+    {
+      "key": "X dělá rozdíly (= způsobuje)",
+      "rx": "\\brozdíl\\w*\\b[^.]{0,40}?\\bdělá\\b|\\bdělá\\b[^.]{0,20}?\\brozdíl\\w*",
+      "label": "X dělá rozdíly (= způsobuje) (X makes the difference / X drives the differences)",
+      "probe": "Rozdíly mezi stránkami dělá hlavně LCP.",
+      "counter": "Rozdíly mezi stránkami způsobuje hlavně LCP."
+    },
+    {
+      "key": "čas padá na X",
+      "rx": "\\bčas\\w*\\s+padá\\s+na\\b",
+      "label": "čas padá na X (the time goes to X / time is spent on X)",
+      "probe": "Rozklad ukazuje, že čas padá na vykreslení.",
+      "counter": "Většinu času zabírá zpoždění vykreslení."
+    },
+    {
+      "key": "barva nese identitu",
+      "rx": "\\bnes\\w*\\s+(jen\\s+|pouze\\s+)?identitu\\b",
+      "label": "barva nese identitu (the colour carries the identity)",
+      "probe": "Brand barva klienta nese jen identitu.",
+      "counter": "Brand barva klienta slouží jen k identitě."
+    },
+    {
+      "key": "síla odkazů teče",
+      "rx": "\\b(?:síl[ay]|sílu|autorit[ay])\\s+(?:\\w+\\s+){0,3}?te(?:če|čou|kla|klo)\\b",
+      "label": "síla odkazů teče (link equity flows)",
+      "probe": "Síla z menu teče přes rozcestník přímo k průvodcům.",
+      "counter": "Z kohoutku teče jen studená voda."
+    },
+    {
+      "key": "stránka sbírá zobrazení / odkazy",
+      "rx": "\\b(?:sbír(?:á|ají|al[aiy]?|at)|sebral[aiy]?|nasbíral[aiy]?|posbíral[aiy]?)\\s+(?:\\w+\\s+){0,4}?(?:zobrazen|impres|proklik|odkaz|návštěv)\\w*",
+      "label": "stránka sbírá zobrazení / odkazy (to collect / pick up impressions)",
+      "probe": "Článek za tři měsíce sebral 36 zobrazení.",
+      "counter": "V lese jsme sbírali houby celé dopoledne."
+    },
+    {
+      "key": "rozbité odkazy",
+      "rx": "\\brozbit(?:ý|é|ých|ým|ou|á)\\s+(?:intern\\w+\\s+)?odkaz\\w*",
+      "label": "rozbité odkazy (broken links)",
+      "probe": "Demo stránky ve Studiích mají rozbité odkazy.",
+      "counter": "Rozbitý telefon jsem odnesl do servisu."
+    },
+    {
+      "key": "Kolik X vydrží, závisí na Y (tázací věta jako podmět)",
+      "rx": "(?i)\\b(?:kolik|jak\\s+(?:dlouho|moc|hodně|rychle|daleko|vysoko))\\b[^.;:!?]{1,70},\\s*(?:závisí|záleží|rozhoduje|určuje)\\b",
+      "label": "Kolik X vydrží, závisí na Y (tázací věta jako podmět) (How much X can hold depends on Y / How long X lasts depends on Y)",
+      "probe": "Kolik zavěšená skříňka vydrží, závisí podle IKEA na materiálu zdi.",
+      "counter": "Kolik to stojí, vám řeknou v obchodě."
     }
   ],
   "generic": {

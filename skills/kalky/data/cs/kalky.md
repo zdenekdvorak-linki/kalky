@@ -363,4 +363,20 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „doplnit energii akumulátoru přes USB" (z „top up the battery via USB-C") → **„dobijete přes USB-C"**
 
+- „přihlásit do Wi-Fi" (z „sign in to Wi-Fi") → **„připojit k Wi-Fi"**
+
+- „X dělá rozdíly (= způsobuje)" (z „X makes the difference / X drives the differences") → **„liší se hlavně v X / rozdíl způsobuje X"**
+
+- „čas padá na X" (z „the time goes to X / time is spent on X") → **„většinu času zabírá X / nejvíc času připadá na X"**
+
+- „barva nese identitu" (z „the colour carries the identity") → **„barva slouží k identitě / vyjadřuje identitu"**
+
+- „síla odkazů teče" (z „link equity flows") → **„přechází, šíří se, předává se"**
+
+- „stránka sbírá zobrazení / odkazy" (z „to collect / pick up impressions") → **„má, získává, získala"**
+
+- „rozbité odkazy" (z „broken links") → **„nefunkční odkazy, odkazy na neexistující adresy"**
+
+- „Kolik X vydrží, závisí na Y (tázací věta jako podmět)" (z „How much X can hold depends on Y / How long X lasts depends on Y") → **„podmětem je podstatné jméno měřené veličiny: „Nosnost zavěšené skříňky závisí na materiálu zdi“, „Životnost potahu závisí na praní“ (a „unese“ místo „vydrží“, když jde o zátěž)"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.
