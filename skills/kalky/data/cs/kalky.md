@@ -383,4 +383,6 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „platit za to <činností> (daň za výhodu)" (z „you pay for it with X / the trade-off is X") → **„za to musíte X; daní za to je X"**
 
+- „kusy dají stěnu (díly dají rozměr/sestavu)" (z „three of these give you a 120 cm wall") → **„ze tří takových postavíte stěnu; tři takové vedle sebe měří 120 cm"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.

@@ -1313,6 +1313,13 @@
       "label": "platit za to <činností> (daň za výhodu) (you pay for it with X / the trade-off is X)",
       "probe": "Platíte za to nabíjením.",
       "counter": "Platíte za to kartou nebo hotově."
+    },
+    {
+      "key": "kusy dají stěnu (díly dají rozměr/sestavu)",
+      "rx": "\\b(dá|dají|dalo|daly|dávají)\\s+(dohromady\\s+)?(stěn\\w+|sestav\\w+|řad\\w+)\\s+(širok\\w+|dlouh\\w+|vysok\\w+)",
+      "label": "kusy dají stěnu (díly dají rozměr/sestavu) (three of these give you a 120 cm wall)",
+      "probe": "Tři takové vedle sebe dají stěnu širokou 120 cm.",
+      "counter": "Dvě a dvě dají čtyři a rodiče si dají stěnu vymalovat."
     }
   ],
   "generic": {
