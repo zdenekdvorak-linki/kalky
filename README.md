@@ -10,7 +10,7 @@ startují na 269 dolarech". Gramaticky je to správně, česky to nezní.
 
 | | |
 |---|---|
-| české kalky | 188 |
+| české kalky | 189 |
 | slovenské kalky | 39 |
 | bohemizmy | 45 |
 | AI obraty | 11 (posuzují se čtením, strojově jen antiteze) |

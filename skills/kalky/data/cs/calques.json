@@ -1306,6 +1306,13 @@
       "label": "od N zákazníků má hodnocení (rated X from N customers)",
       "probe": "Od 18 zákazníků má sada hodnocení 4,2 z 5.",
       "counter": "Od 18 zákazníků má e-shop potvrzenou objednávku."
+    },
+    {
+      "key": "platit za to <činností> (daň za výhodu)",
+      "rx": "\\bplat(?:í|ím|íš|íme|íte)\\s+za\\s+to\\s+\\w+(?:ním|tím)\\b",
+      "label": "platit za to <činností> (daň za výhodu) (you pay for it with X / the trade-off is X)",
+      "probe": "Platíte za to nabíjením.",
+      "counter": "Platíte za to kartou nebo hotově."
     }
   ],
   "generic": {

@@ -381,4 +381,6 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „od N zákazníků má hodnocení" (z „rated X from N customers") → **„podle N zákazníků má hodnocení / N zákazníků ohodnotilo"**
 
+- „platit za to <činností> (daň za výhodu)" (z „you pay for it with X / the trade-off is X") → **„za to musíte X; daní za to je X"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.
