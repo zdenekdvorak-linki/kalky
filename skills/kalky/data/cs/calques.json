@@ -1327,6 +1327,13 @@
       "label": "robot dostal chybu serveru (Googlebot received a server error)",
       "probe": "Googlebot v říjnu nedostal žádnou chybu serveru.",
       "counter": "Žák dostal za chybu v diktátu horší známku."
+    },
+    {
+      "key": "je pro vás, když",
+      "rx": "\\b(?:je|jsou) (?:přímo |právě )?pro vás, (?:když|jestli|pokud)\\b",
+      "label": "je pro vás, když (is for you if)",
+      "probe": "Velká čtečka je pro vás, když chcete psát perem.",
+      "counter": "Připravili jsme pro vás přehled, když vybíráte čtečku."
     }
   ],
   "generic": {

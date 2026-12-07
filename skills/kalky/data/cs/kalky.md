@@ -387,4 +387,6 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „robot dostal chybu serveru" (z „Googlebot received a server error") → **„robot narazil na chybu serveru / server mu vrátil chybu"**
 
+- „je pro vás, když" (z „is for you if") → **„vyberte si ho, když / hodí se vám, když"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.
