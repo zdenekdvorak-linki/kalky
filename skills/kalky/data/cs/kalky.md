@@ -385,4 +385,6 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „kusy dají stěnu (díly dají rozměr/sestavu)" (z „three of these give you a 120 cm wall") → **„ze tří takových postavíte stěnu; tři takové vedle sebe měří 120 cm"**
 
+- „robot dostal chybu serveru" (z „Googlebot received a server error") → **„robot narazil na chybu serveru / server mu vrátil chybu"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.

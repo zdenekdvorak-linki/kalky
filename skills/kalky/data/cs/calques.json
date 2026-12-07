@@ -1320,6 +1320,13 @@
       "label": "kusy dají stěnu (díly dají rozměr/sestavu) (three of these give you a 120 cm wall)",
       "probe": "Tři takové vedle sebe dají stěnu širokou 120 cm.",
       "counter": "Dvě a dvě dají čtyři a rodiče si dají stěnu vymalovat."
+    },
+    {
+      "key": "robot dostal chybu serveru",
+      "rx": "\\b(?:ne)?dosta(?:l|la|lo|li|ly|ne|nou)\\b[^.!?]{0,20}\\bchyb[uy] (?:serveru|[45]\\d\\d)\\b|\\bchyb[uy] (?:serveru|[45]\\d\\d)\\b[^.!?]{0,25}\\b(?:ne)?dosta(?:l|la|lo|li|ly|ne|nou)\\b",
+      "label": "robot dostal chybu serveru (Googlebot received a server error)",
+      "probe": "Googlebot v říjnu nedostal žádnou chybu serveru.",
+      "counter": "Žák dostal za chybu v diktátu horší známku."
     }
   ],
   "generic": {
