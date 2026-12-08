@@ -194,10 +194,42 @@ stejná výhrada („přiznal chybu“, „dodal, že to neví“) objeví v čl
 z textu se stane chvála něčí poctivosti místo zprávy o tom, co se stalo. Nech
 jen výhrady, které nesou novou informaci, a každou jednou.
 
+## 12. Jedna větná stavba pořád dokola
+
+Model najde stavbu, která projde kontrolou, a pak ji použije pokaždé, když má
+říct totéž. Jednotlivá věta je v pořádku, vzor prozradí až její opakování.
+Nejčastější případ je předsunutá vedlejší věta s přiznáním na konci:
+
+- ✗ „Jak dlouho baterie vydrží, nevíme. … Kdy prodej začne, zatím nevíme. …
+  Jestli dorazí i k nám, nevíme.“
+
+Napřed zvaž, jestli čtenář chybějící údaj potřebuje. Když ne, vypusť ho. Když
+ano, spoj neznámé údaje do jednoho místa a stavbu vyber podle věty okolo:
+
+- hlavní věta vpředu: „Zatím nevíme, kdy prodej začne.“
+- podstatné jméno místo vedlejší věty: „Českou cenu zatím neznáme.“
+- co autor opravdu hledal: „Výdrž baterie jsem v návodu nenašel.“
+- rada, co s tím: „Na cenu dopravy se zeptejte, než objednáte.“
+
+Předsunutá stavba smí být v textu nejvýš jednou. Žádná z variant výš není nová
+šablona: když jednu použiješ dvakrát, vznikl jen jiný vzor.
+
+Totéž platí pro každou další stavbu, která se v textu vrací:
+
+- tvrzení, dvojtečka a vysvětlení („Podlaha má tři vrstvy: …“),
+- podmínka na začátku věty („Když…, …“, „Jestli…, …“),
+- krátká úderná věta na konci odstavce,
+- odstavce se stejným půdorysem (fakt, výhrada, rada).
+
+**Kontrola:** přečti za sebou jen první a poslední věty odstavců, pak všechny
+věty, které říkají, že se něco neví. Co má stejný půdorys, přestav. Přestavěná
+věta musí znít aspoň tak přirozeně jako původní, jinak ji nech být.
+
 ## Změny & rozhodnutí
 
 | datum | co | proč |
 | --- | --- | --- |
+| 2026-12-08 | Přidán bod 12 (jedna větná stavba pořád dokola) | Autor si všiml, že model neznalost skoro vždy píše jako „Jak dlouho X vydrží, nevíme.“. V 69 podkladech článků byla tahle stavba 62×, v 38 z nich aspoň jednou. Redakční pravidla ji sama uváděla jako jediný správný vzor. |
 | 2026-11-27 | Přidán bod 11 (ohlašovací věta a detektivní rámec) | Autor si u článku na GeekLife o diagnostice počítače s Claudem stěžoval na horší kvalitu a vytáhl „Verdikt zněl jasně:“ a „Jedna otázka zůstala otevřená.“. Text vznikl z přepisů sezení a výhradu „Claude přiznal / dodal / opravil se“ měl sedmkrát. Regexy pro ohlašovací formule a sčítací věty dostal redakční stylecheck (sdílené pro všechny české weby), `scripts/check.py` v tomhle repu je zatím nemá. |
 | 2026-11-07 | Přidán bod 10 (pokyn ze zadání prosákne do textu) | Úprava uživatele ve srovnání parních čističů na GeekLife: zadání obsahovalo „nic jsme netestovali“, model z toho udělal větu „nic jsem neměřil“ a uživatel ji škrtl. Nejde o pravidlo jednoho webu, ale o to, jak model zachází se zadáním. |
 | 2026-10-30 | Přidán bod 9 (autor obhajuje vlastní číslo) | Úprava uživatele v draftu GeekLife 25134: škrtl „Osm hodin denně jsem nevzal od stropu." V témže článku označil dalších pět vazeb, kde neživá věc dostala lidské sloveso (hodnota povyleze, vývod sedí, sloupec nese, krabice radí); dvě z nich odešly jako kalky do cs/kalky.md, zbytek je stylová preference GeekLife. |
