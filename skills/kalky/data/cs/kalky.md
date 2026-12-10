@@ -391,4 +391,8 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „živá hodnota / ověřeno živě (= aktuální, přímo v systému)" (z „live value / verified live / live theme") → **„aktuální hodnota, ověřeno přímo v obchodě, aktivní motiv"**
 
+- „přebije všechno ostatní" (z „will outweigh / override everything else") → **„zastíní / zkreslí všechno ostatní"**
+
+- „vstoupit do analýzy (o datech)" (z „entered the analysis") → **„zahrnul jsem do analýzy / do analýzy se dostal"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.

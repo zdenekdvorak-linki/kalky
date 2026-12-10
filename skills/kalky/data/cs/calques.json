@@ -1341,6 +1341,20 @@
       "label": "živá hodnota / ověřeno živě (= aktuální, přímo v systému) (live value / verified live / live theme)",
       "probe": "Ověřeno živě v Shopify 9. 12. 2026 a pracovat nad živou hodnotou.",
       "counter": "Na koncertě hráli živě a zákazníci chválili živé barvy obalu."
+    },
+    {
+      "key": "přebije všechno ostatní",
+      "rx": "\\bpřeb(?:ije|ijí|ít|il[aoiy]?)\\s+(?:všechno|vše)\\s+ostatní\\b",
+      "label": "přebije všechno ostatní (will outweigh / override everything else)",
+      "probe": "Doporučuji je vyfiltrovat, jinak přebijí všechno ostatní.",
+      "counter": "Eso přebije všechny ostatní karty v té barvě."
+    },
+    {
+      "key": "vstoupit do analýzy (o datech)",
+      "rx": "\\b(?:(?:vstoupil[aoiy]?|vstupuj[eí]|vstoupí)\\s+do\\s+(?:analýzy|výpočtu|vzorku|modelu)|do\\s+(?:analýzy|výpočtu|vzorku|modelu)\\s+(?:vstoupil[aoiy]?|vstupuj[eí]|vstoupí))\\b",
+      "label": "vstoupit do analýzy (o datech) (entered the analysis)",
+      "probe": "Do analýzy vstoupil každý dotaz s alespoň 101 impresemi.",
+      "counter": "Tým vstoupil do jednání s dodavatelem."
     }
   ],
   "generic": {
