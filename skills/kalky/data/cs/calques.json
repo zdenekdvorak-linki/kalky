@@ -1334,6 +1334,13 @@
       "label": "je pro vás, když (is for you if)",
       "probe": "Velká čtečka je pro vás, když chcete psát perem.",
       "counter": "Připravili jsme pro vás přehled, když vybíráte čtečku."
+    },
+    {
+      "key": "živá hodnota / ověřeno živě (= aktuální, přímo v systému)",
+      "rx": "\\b(?:živ(?:á|é|ou|ého|ém|ým)\\s+(?:hodnot|pol[ei]|motiv|stránk|dat)|(?:ověřen[oaýé]?|zkontrolován[oa]?)\\s+živě)",
+      "label": "živá hodnota / ověřeno živě (= aktuální, přímo v systému) (live value / verified live / live theme)",
+      "probe": "Ověřeno živě v Shopify 9. 12. 2026 a pracovat nad živou hodnotou.",
+      "counter": "Na koncertě hráli živě a zákazníci chválili živé barvy obalu."
     }
   ],
   "generic": {

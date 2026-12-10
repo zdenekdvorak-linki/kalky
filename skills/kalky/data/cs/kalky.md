@@ -389,4 +389,6 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „je pro vás, když" (z „is for you if") → **„vyberte si ho, když / hodí se vám, když"**
 
+- „živá hodnota / ověřeno živě (= aktuální, přímo v systému)" (z „live value / verified live / live theme") → **„aktuální hodnota, ověřeno přímo v obchodě, aktivní motiv"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.
