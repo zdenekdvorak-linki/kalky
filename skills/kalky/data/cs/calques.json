@@ -1355,6 +1355,27 @@
       "label": "vstoupit do analýzy (o datech) (entered the analysis)",
       "probe": "Do analýzy vstoupil každý dotaz s alespoň 101 impresemi.",
       "counter": "Tým vstoupil do jednání s dodavatelem."
+    },
+    {
+      "key": "sekce/soubor drží (obsah)",
+      "rx": "\\b(?:sekc\\w*|soubor\\w*|složk\\w*|dokument\\w*|README|SKILL\\.md)\\b[^.]{0,40}?\\bdrží\\b",
+      "label": "sekce/soubor drží (obsah) (the section holds instructions)",
+      "probe": "Sekce Neříkat čtenáři drží pokyny pro autora.",
+      "counter": "Autor drží v ruce vytištěný soubor."
+    },
+    {
+      "key": "z běhu na běh",
+      "rx": "\\bz běhu na běh\\b",
+      "label": "z běhu na běh (from run to run)",
+      "probe": "Zadání by se měnilo z běhu na běh.",
+      "counter": "Výsledek se liší od běhu k běhu."
+    },
+    {
+      "key": "agenti startují",
+      "rx": "\\bagent\\w*\\b[^.]{0,30}?\\bstartuj\\w*",
+      "label": "agenti startují (agents start fresh / start with)",
+      "probe": "Editor a agenti startují s čistým kontextem.",
+      "counter": "Agenti začínají s čistým kontextem."
     }
   ],
   "generic": {

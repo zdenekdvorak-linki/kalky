@@ -395,4 +395,10 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „vstoupit do analýzy (o datech)" (z „entered the analysis") → **„zahrnul jsem do analýzy / do analýzy se dostal"**
 
+- „sekce/soubor drží (obsah)" (z „the section holds instructions") → **„obsahuje, je v něm"**
+
+- „z běhu na běh" (z „from run to run") → **„při každém běhu, od běhu k běhu"**
+
+- „agenti startují" (z „agents start fresh / start with") → **„agenti začínají"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.
