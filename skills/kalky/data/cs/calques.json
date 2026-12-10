@@ -1376,6 +1376,20 @@
       "label": "agenti startují (agents start fresh / start with)",
       "probe": "Editor a agenti startují s čistým kontextem.",
       "counter": "Agenti začínají s čistým kontextem."
+    },
+    {
+      "key": "nejste v tom sami",
+      "rx": "\\bnejste\\s+v\\s+tom\\s+sam[iy]\\b",
+      "label": "nejste v tom sami (you're not alone (in this))",
+      "probe": "Jestli se vám zdá, že máte míň sil, nejste v tom sami.",
+      "counter": "Nejste v tom domě sami, bydlí tam i sousedé."
+    },
+    {
+      "key": "přehled pokrývá aktivity",
+      "rx": "\\bpokrývá\\s+(víc|více|přes|celkem)?\\s*(než\\s+)?\\d+\\s+(druh|aktivit|sport)",
+      "label": "přehled pokrývá aktivity (covers N activities)",
+      "probe": "Letošní přehled pokrývá víc než 100 druhů aktivit.",
+      "counter": "Pojištění pokrývá škody do 100 tisíc."
     }
   ],
   "generic": {

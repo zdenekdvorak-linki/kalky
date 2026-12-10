@@ -401,4 +401,8 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „agenti startují" (z „agents start fresh / start with") → **„agenti začínají"**
 
+- „nejste v tom sami" (z „you're not alone (in this)") → **„podle dat to tak má víc lidí / není to jen váš dojem"**
+
+- „přehled pokrývá aktivity" (z „covers N activities") → **„zahrnuje / obsahuje"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.
