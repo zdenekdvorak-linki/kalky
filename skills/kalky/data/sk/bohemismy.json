@@ -234,6 +234,24 @@
       "fix": "odpočúvanie (české „odposlech“; funkcia hodiniek, 2026-12-01)",
       "probe": "Tichý odposluch je v Nemecku dôvod na zákaz.",
       "counter": "Odpočúvanie by som bez vedomia dieťaťa nepoužíval."
+    },
+    {
+      "rx": "\\bvyjde\\s+(?:to\\s+|vás\\s+)?(?:v\\s+\\w+\\s+)?na\\s+(?:\\d|pár\\b|necel)",
+      "fix": "stojí (to) / zaplatíte (české „vyjde to na pár stovek“, 2026-12-10)",
+      "probe": "Najlacnejšia zostava vyjde v IKEA na 21,98 €.",
+      "counter": "Najlacnejšia zostava stojí v IKEA 21,98 €."
+    },
+    {
+      "rx": "\\b[nN]ovo\\s+(?:určí|ponúkn|pridá|nastaví|dostan|zapne|zobrazí|ukáže)\\w*",
+      "fix": "teraz / nově → teraz, nanovo (české „nově určíte“, 2026-12-10)",
+      "probe": "Smer prechodu si novo určíte pri troch svetlách.",
+      "counter": "Smer prechodu si teraz určíte pri troch svetlách."
+    },
+    {
+      "rx": "\\bpresťahovan\\w*\\s+(?:\\w+\\s+)?tlačid\\w*|\\btlačid\\w*\\s+(?:\\w+\\s+)?presťahovan\\w*",
+      "fix": "presunuté tlačidlo (české „přestěhované tlačítko“, 2026-12-10)",
+      "probe": "Každé tlačidlo presťahované nadol je vítané.",
+      "counter": "Každé tlačidlo presunuté nadol je vítané."
     }
   ]
 }
