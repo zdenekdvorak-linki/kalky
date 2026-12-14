@@ -405,4 +405,10 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „přehled pokrývá aktivity" (z „covers N activities") → **„zahrnuje / obsahuje"**
 
+- „vyzrálé týdny / kohorty (o datech)" (z „mature weeks / cohorts") → **„uzavřené týdny / týdny s úplnými daty"**
+
+- „dřevo dostanete na linku (get X onto/into Y)" (z „get wood onto your worktop") → **„dřevo do kuchyně doplníte"**
+
+- „trend dejte na věci / dávat trendové prvky do" (z „put the trend on / put trend elements into") → **„módní barvu volte u věcí, trendy se řiďte u doplňků"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.

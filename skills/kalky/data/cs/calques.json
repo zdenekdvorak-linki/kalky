@@ -1390,6 +1390,27 @@
       "label": "přehled pokrývá aktivity (covers N activities)",
       "probe": "Letošní přehled pokrývá víc než 100 druhů aktivit.",
       "counter": "Pojištění pokrývá škody do 100 tisíc."
+    },
+    {
+      "key": "vyzrálé týdny / kohorty (o datech)",
+      "rx": "\\b(?:ne)?vyzrál\\w*\\s+(?:týd\\w+|měsíc\\w*|kohort\\w*|období\\w*|dat(?:a|ech|ům|y)?\\b|URL\\b)",
+      "label": "vyzrálé týdny / kohorty (o datech) (mature weeks / cohorts)",
+      "probe": "Srovnání bere posledních 12 vyzrálých týdnů.",
+      "counter": "Vyzrálé víno a dvanáct týdnů zrání v sudu."
+    },
+    {
+      "key": "dřevo dostanete na linku (get X onto/into Y)",
+      "rx": "\\b(?:dřevo|mosaz|kov|kámen|barvu|odstín|zeleň|trend)\\s+dostanete\\s+(?:na|do)\\b",
+      "label": "dřevo dostanete na linku (get X onto/into Y) (get wood onto your worktop)",
+      "probe": "Dřevo dostanete na linku i bez nové pracovní desky.",
+      "counter": "Dřevo dostanete v hobby marketu i nařezané na míru."
+    },
+    {
+      "key": "trend dejte na věci / dávat trendové prvky do",
+      "rx": "\\b(?:trend\\w*\\s+(?:dejte|dávejte|dát|dávat)|(?:dejte|dávejte|dát|dávat)\\s+trend\\w*(?:\\s+\\w+)?)\\s+(?:na|do)\\b",
+      "label": "trend dejte na věci / dávat trendové prvky do (put the trend on / put trend elements into)",
+      "probe": "Trend dejte na věci, které snadno vyměníte.",
+      "counter": "Na trend dejte jen tehdy, když se vám opravdu líbí."
     }
   ],
   "generic": {
