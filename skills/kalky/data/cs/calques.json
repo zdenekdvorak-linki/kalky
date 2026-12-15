@@ -1411,6 +1411,27 @@
       "label": "trend dejte na věci / dávat trendové prvky do (put the trend on / put trend elements into)",
       "probe": "Trend dejte na věci, které snadno vyměníte.",
       "counter": "Na trend dejte jen tehdy, když se vám opravdu líbí."
+    },
+    {
+      "key": "vyhledávání plní bot (= obstarává)",
+      "rx": "\\bplní\\s+[\\w-]*[Bb]ot\\b",
+      "label": "vyhledávání plní bot (= obstarává) (those are served / fulfilled by the bot)",
+      "probe": "Odpovědi s vyhledáváním ty plní OAI-SearchBot.",
+      "counter": "Nádrž plní čerpadlo vodou."
+    },
+    {
+      "key": "požadavky stály backend N s",
+      "rx": "\\bstál[aiy]?\\s+(backend|server|databázi)\\b",
+      "label": "požadavky stály backend N s (requests cost the backend N seconds)",
+      "probe": "Požadavky stály backend 7 014 s denně.",
+      "counter": "Nový server stál dvacet tisíc."
+    },
+    {
+      "key": "trend z jednoho dne nedělám",
+      "rx": "\\btrend\\s+(ne)?dělám\\b|\\bnedělám\\s+trend\\b|\\bdělat\\s+trend\\b",
+      "label": "trend z jednoho dne nedělám (I'm not making a trend out of one day)",
+      "probe": "Z jednoho dne trend nedělám.",
+      "counter": "Trend dělá ceny vyšší."
     }
   ],
   "generic": {

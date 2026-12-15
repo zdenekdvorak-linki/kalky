@@ -411,4 +411,10 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „trend dejte na věci / dávat trendové prvky do" (z „put the trend on / put trend elements into") → **„módní barvu volte u věcí, trendy se řiďte u doplňků"**
 
+- „vyhledávání plní bot (= obstarává)" (z „those are served / fulfilled by the bot") → **„obstarává, vyřizuje"**
+
+- „požadavky stály backend N s" (z „requests cost the backend N seconds") → **„zabraly backendu N s, zatížily backend"**
+
+- „trend z jednoho dne nedělám" (z „I'm not making a trend out of one day") → **„trend z toho nevyvozuji"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.
