@@ -37,7 +37,8 @@ který chytit nesmí.
    ```
 
    Návratový kód 0 = čisté, 1 = nálezy, 2 = rozbitá data. Sekce „Varování"
-   (obecný vzor kalku, tři a víc vět začínajících „Tento/Tato/Toto") verdikt
+   (obecný vzor kalku, tři a víc vět začínajících „Tento/Tato/Toto", tři a víc
+   obecných „kdo" místo oslovení) verdikt
    neovlivní, nálezy z ní posuď podle kontextu.
 
 2. **Bez Pythonu** (chat bez spouštění kódu) si přečti `data/cs/kalky.md`

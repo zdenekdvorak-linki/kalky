@@ -159,7 +159,8 @@ class CheckTest(unittest.TestCase):
         code, out = self.run_cli(['--json', '-'], 'Výhoda leží v ceně.')
         self.assertEqual(code, 1)
         res = json.loads(out)
-        self.assertEqual(set(res), {'calques', 'bohemisms', 'antithesis', 'generic', 'demonstrative'})
+        self.assertEqual(set(res), {'calques', 'bohemisms', 'antithesis', 'generic', 'demonstrative',
+                                    'generic_kdo'})
         self.assertTrue(res['calques'][0]['fix'])
 
     def test_demonstratives_warn_from_three(self):
@@ -178,6 +179,23 @@ class CheckTest(unittest.TestCase):
         d = check.load('cs')
         text = 'V tento den. Na toto téma. Pro tyto lidi. A tento model taky.'
         self.assertEqual(check.check(text, d)['demonstrative'], [])
+
+    def test_generic_kdo_warns_from_three(self):
+        d = check.load('cs')
+        two = 'Kdo chce, přidá whisky. Recept zvládne i ten, kdo s pečením začíná.'
+        self.assertEqual(check.check(two, d)['generic_kdo'], [])
+        three = two + ' Pro všechny, kdo nestíhají, je tu nepečené cukroví.'
+        self.assertEqual(len(check.check(three, d)['generic_kdo']), 3)
+        # jen varovani: verdikt zustava cisty, navratovy kod 0
+        code, out = self.run_cli(['-'], three)
+        self.assertEqual(code, 0)
+        self.assertIn('obecné „kdo“', out)
+        self.assertIn('ČISTÉ', out)
+
+    def test_generic_kdo_skips_questions(self):
+        d = check.load('cs')
+        text = 'Kdo to upekl? Kdo to snědl? Kdo za to může? Kdo ví?'
+        self.assertEqual(check.check(text, d)['generic_kdo'], [])
 
     def test_code_blocks_ignored(self):
         code, _ = self.run_cli(['-'], '```\nUvnitř sedí čip.\n```\nText bez chyb.')
