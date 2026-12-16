@@ -13,7 +13,7 @@ startují na 269 dolarech". Gramaticky je to správně, česky to nezní.
 | české kalky | 206 |
 | slovenské kalky | 39 |
 | bohemizmy | 48 |
-| AI obraty | 12 (posuzují se čtením, strojově jen antiteze) |
+| AI obraty | 13 (posuzují se čtením, strojově jen antiteze) |
 
 Každé pravidlo má větu, kterou regex musí chytit, a většinou i protipříklad,
 který chytit nesmí. Test to ověřuje u každé změny, takže seznam může růst

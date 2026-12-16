@@ -225,10 +225,37 @@ Totéž platí pro každou další stavbu, která se v textu vrací:
 věty, které říkají, že se něco neví. Co má stejný půdorys, přestav. Přestavěná
 věta musí znít aspoň tak přirozeně jako původní, jinak ji nech být.
 
+## 13. Ploché „X je…“ a dvojtečka místo spojky
+
+Model popisuje svět konstatováním: podmět, sloveso „být“, vlastnost. Jedna
+taková věta nevadí, řada za sebou zní jako výpis z katalogu a čtenáři v ní
+nic neplyne.
+
+- ✗ „Těsto je ze špaldové mouky.“
+- ✓ „Základ těsta tvoří špaldová mouka.“
+- ✗ „Tahle verze je veganská a díky krátkému postupu ji stihnete…“
+- ✓ „Tuhle veganskou verzi stihnete díky krátkému postupu i mezi pečením
+  a zdobením stromečku.“
+
+Piš, co se děje: dějové sloveso („tvoří“, „drží“, „stihnete“, „vydrží“),
+jiný začátek věty, uvozovací slovo („Proto“, „Navíc“, „Díky tomu“). Na „Je
+to…“ a „X je/jsou…“ na začátku věty sáhni nejvýš dvakrát v textu.
+
+Dvojtečku generovaný text nadužívá místo spojky („Podlaha má tři vrstvy: …“,
+„Výsledek: …“). Dvojtečka uvozuje výčet nebo citaci. Jinak z ní udělej dvě
+věty, nebo ji nahraď spojkou („protože“, „takže“, „a proto“).
+
+- ✗ „Potah má jednu výhodu: jde vyprat v pračce.“
+- ✓ „Potah se navíc dá vyprat v pračce.“
+
+**Kontrola:** spočítej věty, které začínají „Je to“ nebo podmětem a „je/jsou“,
+a dvojtečky mimo výčty. Nad dvě od každého přestav ty, které nic nevysvětlují.
+
 ## Změny & rozhodnutí
 
 | datum | co | proč |
 | --- | --- | --- |
+| 2026-12-16 | Přidán bod 13 (ploché „X je…“ a dvojtečka místo spojky) | Copywriterka e-shopu s potravinami vrátila koncept článku plný vět „Těsto je…“, „Recept je…“ a dvojteček. Na 124 článcích z vlastních webů mělo 34 % víc než dvě takové věty a 60 % víc než dvě dvojtečky v souvislém textu. Redakční stylecheck je od teď hlásí jako varování nad dva výskyty, `scripts/check.py` v tomhle repu je zatím nemá. |
 | 2026-12-08 | Přidán bod 12 (jedna větná stavba pořád dokola) | Autor si všiml, že model neznalost skoro vždy píše jako „Jak dlouho X vydrží, nevíme.“. V 69 podkladech článků byla tahle stavba 62×, v 38 z nich aspoň jednou. Redakční pravidla ji sama uváděla jako jediný správný vzor. |
 | 2026-11-27 | Přidán bod 11 (ohlašovací věta a detektivní rámec) | Autor si u článku na GeekLife o diagnostice počítače s Claudem stěžoval na horší kvalitu a vytáhl „Verdikt zněl jasně:“ a „Jedna otázka zůstala otevřená.“. Text vznikl z přepisů sezení a výhradu „Claude přiznal / dodal / opravil se“ měl sedmkrát. Regexy pro ohlašovací formule a sčítací věty dostal redakční stylecheck (sdílené pro všechny české weby), `scripts/check.py` v tomhle repu je zatím nemá. |
 | 2026-11-07 | Přidán bod 10 (pokyn ze zadání prosákne do textu) | Úprava uživatele ve srovnání parních čističů na GeekLife: zadání obsahovalo „nic jsme netestovali“, model z toho udělal větu „nic jsem neměřil“ a uživatel ji škrtl. Nejde o pravidlo jednoho webu, ale o to, jak model zachází se zadáním. |
