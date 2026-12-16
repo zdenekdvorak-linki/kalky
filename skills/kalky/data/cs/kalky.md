@@ -417,4 +417,8 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „trend z jednoho dne nedělám" (z „I'm not making a trend out of one day") → **„trend z toho nevyvozuji"**
 
+- „kdo hledá recept, ať začne tady" (z „anyone looking for a recipe should start here") → **„hledáte-li recept, začněte touhle verzí"**
+
+- „začněte tady" (z „start here") → **„tohle je pro vás / sáhněte nejdřív po…"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.

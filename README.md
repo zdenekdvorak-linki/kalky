@@ -10,7 +10,7 @@ startují na 269 dolarech". Gramaticky je to správně, česky to nezní.
 
 | | |
 |---|---|
-| české kalky | 206 |
+| české kalky | 208 |
 | slovenské kalky | 39 |
 | bohemizmy | 48 |
 | AI obraty | 13 (posuzují se čtením, strojově jen antiteze) |
@@ -81,7 +81,8 @@ protože se občas spustí i nad správnou větou.
 
 Jako varování hlásí i hromadění vět, které začínají „Tento/Tato/Toto", tedy
 doslovný převod anglického „This model…". Jedna taková věta nevadí, `check.py`
-se ozve až od tří v jednom textu.
+se ozve až od tří v jednom textu. Stejně počítá obecné „kdo" místo oslovení
+čtenáře („Kdo chce, přidá…", „pro ty, kdo…"), převod anglického „Anyone who…".
 
 ## Jak přispět
 

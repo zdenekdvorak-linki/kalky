@@ -1432,6 +1432,20 @@
       "label": "trend z jednoho dne nedělám (I'm not making a trend out of one day)",
       "probe": "Z jednoho dne trend nedělám.",
       "counter": "Trend dělá ceny vyšší."
+    },
+    {
+      "key": "kdo hledá recept, ať začne tady",
+      "rx": "\\bkdo\\b[^.!?]{2,80},\\s+ať\\s+\\w+",
+      "label": "kdo hledá recept, ať začne tady (anyone looking for a recipe should start here)",
+      "probe": "Kdo hledá recept na pořádně plný hrnek, ať začne tady.",
+      "counter": "Kdo chce, přidá kapku whisky."
+    },
+    {
+      "key": "začněte tady",
+      "rx": "\\bzačn(?:ěte|ete|e|i)\\s+(?:právě\\s+)?(?:tady|tu|zde)\\b",
+      "label": "začněte tady (start here)",
+      "probe": "Kdo před Vánoci nestíhá, začne právě tady.",
+      "counter": "Stezka začíná tady u rybníka."
     }
   ],
   "generic": {
@@ -1452,5 +1466,14 @@
     "fix": "začni podstatným jménem („Model…“), zájmenem „ten/takový“, nebo zájmeno vynech",
     "probe": "Router stojí 2 000 Kč. Tento model zvládne Wi-Fi 7.",
     "counter": "Model zvládne Wi-Fi 7 a v tento den vyjde aktualizace."
+  },
+  "generic_kdo": {
+    "_comment": "Obecné „kdo“ místo oslovení čtenáře je převod anglického „Anyone who…“ / „Those who…“. Jednotlivě je to správná čeština („Kdo chce, přidá whisky.“), vadí, až když se hromadí. Počítá se na celý text a hlásí se nad prahem, jen jako varování. Otázky („Kdo to upekl?“) se nepočítají. V šesti vánočních listiclech e-shopu s potravinami (prosinec 2026) bylo 1 až 4 na článek, v jednom výběrovém článku 11. Regex je bez re.I.",
+    "rx": "(?:(?:^|[.!?…][\"“”)]?\\s+)(Kdo\\b[^.!?…]{0,60})(?=[^.!?…]*[.!…])|\\b((?:ten|ta|ti|ty|těm|tomu|toho|tím|každý|každého|každému|všichni|všechny|všem|někoho|někomu|nikoho)\\s*,\\s*kdo\\b[^,.!?…]{0,40})|\\b((?:a|ale)\\s+kdo\\s+[^,.!?…]{0,40}))",
+    "max": 2,
+    "label": "obecné „kdo“ místo oslovení (z „Anyone who…“ / „Those who…“)",
+    "fix": "oslov čtenáře přímo: „Hledáte-li…“, „Pokud…“, „Máte-li rádi…“, nebo otázkou „Nestíháte?“",
+    "probe": "Kdo chce, přidá kapku whisky.",
+    "counter": "Kdo to upekl? Nevím, ale chutná skvěle."
   }
 }

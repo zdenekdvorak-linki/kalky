@@ -60,6 +60,9 @@ def load(lang):
     dem = data.get('demonstrative')
     if dem and (not re.search(dem['rx'], dem['probe']) or re.search(dem['rx'], dem['counter'])):
         raise DataError('%s: regex ukazovacích zájmen nesedí s probe/counter' % lang)
+    kdo = data.get('generic_kdo')
+    if kdo and (not re.search(kdo['rx'], kdo['probe']) or re.search(kdo['rx'], kdo['counter'])):
+        raise DataError('%s: regex obecného „kdo" nesedí s probe/counter' % lang)
 
     data['bohemisms'] = []
     boh_path = os.path.join(base, 'bohemismy.json')
@@ -83,7 +86,8 @@ def prepare(text):
 def check(text, data, antithesis_max=0):
     text = prepare(text)
     flat = ' '.join(l.strip() for l in text.split('\n') if l.strip())
-    res = {'calques': [], 'bohemisms': [], 'antithesis': [], 'generic': [], 'demonstrative': []}
+    res = {'calques': [], 'bohemisms': [], 'antithesis': [], 'generic': [], 'demonstrative': [],
+           'generic_kdo': []}
 
     for c in data['calques']:
         for m in re.finditer(c['rx'], flat, re.I):
@@ -117,6 +121,14 @@ def check(text, data, antithesis_max=0):
         hits = [m.group(1).strip() for m in re.finditer(dem['rx'], flat)]
         if len(hits) > dem['max']:
             res['demonstrative'] = hits
+
+    # Obecne „kdo" misto osloveni („Anyone who…"): stejne jako u ukazovacich
+    # zajmen jen nad prahem a jen jako varovani. Bez re.I, otazky se nepocitaji.
+    kdo = data.get('generic_kdo')
+    if kdo:
+        hits = [next(g for g in m.groups() if g).strip() for m in re.finditer(kdo['rx'], flat)]
+        if len(hits) > kdo['max']:
+            res['generic_kdo'] = hits
     return res
 
 
@@ -144,6 +156,12 @@ def report(res, data, lang):
         out.append('Varování: %s, %dx (text unese nejvýš %dx); %s:'
                    % (dem['label'], len(res['demonstrative']), dem['max'], dem['fix']))
         for h in res['demonstrative']:
+            out.append('  - %s…' % h)
+    if res['generic_kdo']:
+        kdo = data['generic_kdo']
+        out.append('Varování: %s, %dx (text unese nejvýš %dx); %s:'
+                   % (kdo['label'], len(res['generic_kdo']), kdo['max'], kdo['fix']))
+        for h in res['generic_kdo']:
             out.append('  - %s…' % h)
     hard = res['calques'] or res['bohemisms'] or res['antithesis']
     out.append('')

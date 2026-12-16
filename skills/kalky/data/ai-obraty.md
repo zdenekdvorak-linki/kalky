@@ -251,10 +251,32 @@ věty, nebo ji nahraď spojkou („protože“, „takže“, „a proto“).
 **Kontrola:** spočítej věty, které začínají „Je to“ nebo podmětem a „je/jsou“,
 a dvojtečky mimo výčty. Nad dvě od každého přestav ty, které nic nevysvětlují.
 
+## 14. Obecné „kdo“ místo oslovení
+
+Model mluví o čtenáři ve třetí osobě: „Kdo hledá…, ať začne tady“, „Kdo
+nestíhá, sáhne po…“, „pro ty, kdo…“. Je to převod anglického „Anyone who…“,
+„Whoever…“ a „Those who…“. Česky tak text drží čtenáře na odstup, a když je
+navíc postavený jako rozkaz ve třetí osobě („ať začne“), zní jako přísloví
+nebo úřední pokyn.
+
+- ✗ „Kdo hledá recept na pořádně plný hrnek, ať začne tady.“
+- ✓ „Hledáte recept na pořádně plný hrnek? Začněte touhle kořeněnou verzí.“
+- ✗ „Kdo před Vánoci nestíhá, začne právě tady.“
+- ✓ „Nestíháte před Vánoci? Tohle cukroví zvládnete bez trouby.“
+
+Jednotlivě je obecné „kdo“ správná čeština a v postupu receptu se hodí
+(„Kdo chce, přidá kapku whisky.“). Vadí, až když se hromadí. Jinde oslov
+čtenáře přímo: „Hledáte-li…“, „Máte-li rádi…“, „Pokud…“, nebo otázkou.
+
+**Kontrola:** `scripts/check.py` hlásí varování od tří obecných „kdo“
+v jednom textu, otázky nepočítá. Vazby „Kdo X, ať Y“ a „začněte tady“ jsou
+jako kalky v `cs/kalky.md`.
+
 ## Změny & rozhodnutí
 
 | datum | co | proč |
 | --- | --- | --- |
+| 2026-12-16 | Přidán bod 14 (obecné „kdo“ místo oslovení), kalky „Kdo X, ať Y“ a „začněte tady“, varování v `check.py` od tří výskytů | Autor vrátil v perexu receptového článku na blogu e-shopu s potravinami větu „Kdo hledá recept na pořádně plný hrnek, ať začne tady“. V šesti vánočních listiclech bylo obecné „kdo“ 1× až 4× na článek, ve výběrovém článku k Black Friday 11×, a žádná kontrola ho nehlásila. |
 | 2026-12-16 | Přidán bod 13 (ploché „X je…“ a dvojtečka místo spojky) | Copywriterka e-shopu s potravinami vrátila koncept článku plný vět „Těsto je…“, „Recept je…“ a dvojteček. Na 124 článcích z vlastních webů mělo 34 % víc než dvě takové věty a 60 % víc než dvě dvojtečky v souvislém textu. Redakční stylecheck je od teď hlásí jako varování nad dva výskyty, `scripts/check.py` v tomhle repu je zatím nemá. |
 | 2026-12-08 | Přidán bod 12 (jedna větná stavba pořád dokola) | Autor si všiml, že model neznalost skoro vždy píše jako „Jak dlouho X vydrží, nevíme.“. V 69 podkladech článků byla tahle stavba 62×, v 38 z nich aspoň jednou. Redakční pravidla ji sama uváděla jako jediný správný vzor. |
 | 2026-11-27 | Přidán bod 11 (ohlašovací věta a detektivní rámec) | Autor si u článku na GeekLife o diagnostice počítače s Claudem stěžoval na horší kvalitu a vytáhl „Verdikt zněl jasně:“ a „Jedna otázka zůstala otevřená.“. Text vznikl z přepisů sezení a výhradu „Claude přiznal / dodal / opravil se“ měl sedmkrát. Regexy pro ohlašovací formule a sčítací věty dostal redakční stylecheck (sdílené pro všechny české weby), `scripts/check.py` v tomhle repu je zatím nemá. |
