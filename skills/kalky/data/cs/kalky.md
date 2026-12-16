@@ -421,4 +421,12 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „začněte tady" (z „start here") → **„tohle je pro vás / sáhněte nejdřív po…"**
 
+- „stránka je / není cílem (pro dotaz)" (z „the page is (not) the target for the query") → **„na dotaz má odpovídat stránka X; stránka se pro trh nehodí"**
+
+- „ceník nese cenu / stránka nese téma" (z „the price list carries the price / the page carries the topic") → **„ceník uvádí jen cenu; téma má stránka už v titulku"**
+
+- „stránka dostává nové sekce" (z „the page gets four new sections") → **„na stránku přidávám / navrhuji čtyři nové sekce"**
+
+- „hledanost táhne (jazyk, trh)" (z „English drives most of the search volume") → **„nejvíc hledanosti připadá na angličtinu"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.

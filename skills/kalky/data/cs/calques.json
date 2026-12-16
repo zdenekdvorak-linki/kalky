@@ -1446,6 +1446,34 @@
       "label": "začněte tady (start here)",
       "probe": "Kdo před Vánoci nestíhá, začne právě tady.",
       "counter": "Stezka začíná tady u rybníka."
+    },
+    {
+      "key": "stránka je / není cílem (pro dotaz)",
+      "rx": "\\bstránk\\w*\\s+(?:\\w+\\s+){0,6}?(?:(?:je|není|nejsou|jsou)\\s+(?:\\w+\\s+){0,4}?cíl(?:em)?\\b|cílem\\b)",
+      "label": "stránka je / není cílem (pro dotaz) (the page is (not) the target for the query)",
+      "probe": "Stránka Kuriérske služby je cílem pro obecné dotazy na přepravu.",
+      "counter": "Cílem stránky je získat poptávky od e-shopů."
+    },
+    {
+      "key": "ceník nese cenu / stránka nese téma",
+      "rx": "\\b(?:stránk\\w*|ceník\\w*|článe?k\\w*|text\\w*|titul\\w*)\\s+(?:\\w+\\s+){0,6}?(?:nese|nesou|nesl[aoy]?)\\s+(?:\\w+\\s+){0,2}?(?:cen\\w*|tém\\w*|informac\\w*|údaj\\w*|klíčov\\w*)",
+      "label": "ceník nese cenu / stránka nese téma (the price list carries the price / the page carries the topic)",
+      "probe": "Ceník nese jen cenu a podmínky chybí.",
+      "counter": "Kurýr nese balík ke dveřím a ceník leží na stole."
+    },
+    {
+      "key": "stránka dostává nové sekce",
+      "rx": "\\b(?:dostáv\\w*|dostane|dostanou|dostal[aiy]?)\\s+(?:\\w+\\s+){0,3}?(?:nov\\w+\\s+)?(?:sekc\\w*|H2\\b|nadpis\\w*)",
+      "label": "stránka dostává nové sekce (the page gets four new sections)",
+      "probe": "Stránka kurýrních služeb už dostává čtyři nové sekce.",
+      "counter": "Na stránku kurýrních služeb přidávám čtyři nové sekce."
+    },
+    {
+      "key": "hledanost táhne (jazyk, trh)",
+      "rx": "\\b(?:hledanost\\w*|návštěvnost\\w*|poptávk\\w*)\\s+(?:\\w+\\s+){0,2}?táhn\\w*|\\btáhn\\w*\\s+(?:\\w+\\s+){0,2}?(?:hledanost|návštěvnost|poptávk)\\w*",
+      "label": "hledanost táhne (jazyk, trh) (English drives most of the search volume)",
+      "probe": "Hledanost nejvíc táhne angličtina.",
+      "counter": "Jednání se táhne už druhý týden."
     }
   ],
   "generic": {
