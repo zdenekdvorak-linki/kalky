@@ -1474,6 +1474,20 @@
       "label": "hledanost táhne (jazyk, trh) (English drives most of the search volume)",
       "probe": "Hledanost nejvíc táhne angličtina.",
       "counter": "Jednání se táhne už druhý týden."
+    },
+    {
+      "key": "velký obraz (= širší souvislosti)",
+      "rx": "(?i)\\bvelk\\w* obraz\\w*\\s+(stav\\w*|ukazuj\\w*|říká|zní|je\\s+takov\\w*)|\\b(vidět|vidí\\w*|vidím\\w*|pochopit|ukázat|pohled\\s+na|nahlédnout\\s+na)\\s+velk\\w*\\s+obraz",
+      "label": "velký obraz (= širší souvislosti) (the big picture)",
+      "probe": "Velký obraz staví na jedné metafoře.",
+      "counter": "Na zdi visel velký obraz od Muchy."
+    },
+    {
+      "key": "dát (něco) na taxametr",
+      "rx": "\\b(dá\\w*|dal\\w*|dát|dávat|posla\\w*|posíl\\w*)\\s+(?!ruk|prst|dlaň|nohu)(\\S+\\s+){0,4}?na\\s+taxametr",
+      "label": "dát (něco) na taxametr (put (something) on the meter)",
+      "probe": "Google dává Workspace API na taxametr.",
+      "counter": "Řidič dal ruku na taxametr."
     }
   ],
   "generic": {

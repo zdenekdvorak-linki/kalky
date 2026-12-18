@@ -429,4 +429,8 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „hledanost táhne (jazyk, trh)" (z „English drives most of the search volume") → **„nejvíc hledanosti připadá na angličtinu"**
 
+- „velký obraz (= širší souvislosti)" (z „the big picture") → **„širší souvislosti / celkový pohled / v širších souvislostech"**
+
+- „dát (něco) na taxametr" (z „put (something) on the meter") → **„zpoplatnit / začít účtovat za"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.
