@@ -433,4 +433,6 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „dát (něco) na taxametr" (z „put (something) on the meter") → **„zpoplatnit / začít účtovat za"**
 
+- „tvrzení nese obraz / obraz nese tvrzení" (z „the image carries the claim") → **„za tvrzení se počítá i obrázek; i obrázek něco tvrdí"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.

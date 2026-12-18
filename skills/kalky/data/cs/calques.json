@@ -1488,6 +1488,13 @@
       "label": "dát (něco) na taxametr (put (something) on the meter)",
       "probe": "Google dává Workspace API na taxametr.",
       "counter": "Řidič dal ruku na taxametr."
+    },
+    {
+      "key": "tvrzení nese obraz / obraz nese tvrzení",
+      "rx": "\\b(tvrzen[ií]|sd[eě]len[ií])\\s+(nese|nesou)\\b|\\b(nese|nesou)\\s+(i\\s+|tak[eé]\\s+|taky\\s+)?(tvrzen[ií]|sd[eě]len[ií])\\b",
+      "label": "tvrzení nese obraz / obraz nese tvrzení (the image carries the claim)",
+      "probe": "Tvrzení nese i obraz.",
+      "counter": "Nesouhlasná tvrzení neseme těžce."
     }
   ],
   "generic": {
