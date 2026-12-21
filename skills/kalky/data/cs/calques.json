@@ -1495,6 +1495,20 @@
       "label": "tvrzení nese obraz / obraz nese tvrzení (the image carries the claim)",
       "probe": "Tvrzení nese i obraz.",
       "counter": "Nesouhlasná tvrzení neseme těžce."
+    },
+    {
+      "key": "tříměsíční okno (= období)",
+      "rx": "\\b(?:(?:tří|dvou|čtyř|šesti)?měsíční|(?:dvou|čtyř)?týdenní|(?:led|ún|břez|dub|květ|červ|srp|zář|říj|listopad|prosin)\\w*ov[éáý]\\w*|prosincov\\w+)\\s+ok(?:no|na|nu|nem|en|nech)\\b",
+      "label": "tříměsíční okno (= období) (a three-month window)",
+      "probe": "Obě tříměsíční okna se zčásti překrývají.",
+      "counter": "V kuchyni vyměnili dvě okna a otevřeli nové okno prohlížeče."
+    },
+    {
+      "key": "otevřená závada (= nevyřešená)",
+      "rx": "\\botevřen(?:á|é|ou|ých|ým|ými)\\s+(?:závad|chyb)(?:a|y|u|ě|ou|ám|ami|ách)?\\b",
+      "label": "otevřená závada (= nevyřešená) (open issue)",
+      "probe": "Je to nejstarší otevřená závada.",
+      "counter": "Zůstává otevřená otázka, kdo závadu opraví."
     }
   ],
   "generic": {

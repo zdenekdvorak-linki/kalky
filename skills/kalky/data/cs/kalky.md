@@ -435,4 +435,8 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „tvrzení nese obraz / obraz nese tvrzení" (z „the image carries the claim") → **„za tvrzení se počítá i obrázek; i obrázek něco tvrdí"**
 
+- „tříměsíční okno (= období)" (z „a three-month window") → **„tříměsíční období / období od–do"**
+
+- „otevřená závada (= nevyřešená)" (z „open issue") → **„nevyřešená / dosud neopravená závada"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.
