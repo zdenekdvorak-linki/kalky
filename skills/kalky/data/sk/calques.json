@@ -270,6 +270,13 @@
       "label": "most (Hue Bridge) (bridge)",
       "probe": "Funkcia potrebuje most Hue Bridge Pro za necelých 130 eur.",
       "counter": "Cez most sme išli pešo."
+    },
+    {
+      "key": "investovať ako anjel",
+      "rx": "\\binvest(ova\\w+|uj\\w+) ako (biznis |business )?anj[ei]l",
+      "label": "investovať ako anjel (invest as an angel)",
+      "probe": "Potom investoval ako biznis anjel do desiatich startupov.",
+      "counter": "Ako anjelský investor podporil desať startupov."
     }
   ],
   "generic": {

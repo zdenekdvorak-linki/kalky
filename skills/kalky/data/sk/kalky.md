@@ -97,4 +97,6 @@ Slovo znie v angličtine aj slovenčine podobne, ale znamená niečo iné. Doslo
 
 - „most (Hue Bridge)" (z „bridge") → **„riadiaca jednotka, alebo Hue Bridge / Bridge Pro"**
 
+- „investovať ako anjel" (z „invest as an angel") → **„ako anjelský investor podporil (startupy)"**
+
 Zoznam doplňuj, jakmile na další kalk narazíš.

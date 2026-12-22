@@ -435,8 +435,16 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „tvrzení nese obraz / obraz nese tvrzení" (z „the image carries the claim") → **„za tvrzení se počítá i obrázek; i obrázek něco tvrdí"**
 
+- „vedle obou leží levnější varianta (o nabídce zboží)" (z „next to both sits a cheaper version") → **„obě novinky mají v nabídce levnější obdobu stejné velikosti / ve stejné velikosti koupíte i levnější kus"**
+
+- „pohovka se nově rozkládá (= přibyla rozkládací verze)" (z „the sofa now folds out") → **„pohovka má nově rozkládací verzi / přibyla rozkládací verze; model, který čtenář zná, se nezměnil"**
+
+- „lůžko si vezme místo (o věcech)" (z „the bed takes up space") → **„lůžko zabere místo / pohovka zabere víc místa, i když je složená"**
+
 - „tříměsíční okno (= období)" (z „a three-month window") → **„tříměsíční období / období od–do"**
 
 - „otevřená závada (= nevyřešená)" (z „open issue") → **„nevyřešená / dosud neopravená závada"**
+
+- „investovat jako anděl" (z „invest as an angel") → **„jako andělský investor podpořil (startupy)"**
 
 Seznam doplňuj, jakmile na další kalk narazíš.

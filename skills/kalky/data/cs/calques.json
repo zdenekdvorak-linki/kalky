@@ -1497,6 +1497,27 @@
       "counter": "Nesouhlasná tvrzení neseme těžce."
     },
     {
+      "key": "vedle obou leží levnější varianta (o nabídce zboží)",
+      "rx": "\\bvedle\\s+(?:obou|nich|něj|něho|ní|toho)\\s+(?:\\w+\\s+)?(?:leží|stojí|sedí)\\b[^.!?]{0,60}\\b(?:variant|verz|alternativ|obdob)\\w*",
+      "label": "vedle obou leží levnější varianta (o nabídce zboží) (next to both sits a cheaper version)",
+      "probe": "Vedle obou leží ve stejném rozměru levnější varianta.",
+      "counter": "Vedle ní leží kniha a lampička."
+    },
+    {
+      "key": "pohovka se nově rozkládá (= přibyla rozkládací verze)",
+      "rx": "\\b(?:se\\s+nově|nově\\s+se)\\s+(?:rozkládá|skládá|sklápí|otáčí|polohuje)\\w*",
+      "label": "pohovka se nově rozkládá (= přibyla rozkládací verze) (the sofa now folds out)",
+      "probe": "IKEA EKHOLMA se nově rozkládá.",
+      "counter": "Pohovka EKHOLMA má nově rozkládací verzi a služba se nově jmenuje jinak."
+    },
+    {
+      "key": "lůžko si vezme místo (o věcech)",
+      "rx": "\\bmísto\\s+si\\s+(?:\\w+\\s+){0,3}(?:vezm|bere|berou)\\w*|\\b(?:vezme|vezmou|bere|berou)\\s+(?:si\\s+)?(?:hodně|moc|málo|méně|míň|víc|více|příliš|spoustu)\\s+(?:\\w+\\s+)?místa\\b",
+      "label": "lůžko si vezme místo (o věcech) (the bed takes up space)",
+      "probe": "Místo si ale lůžko vezme, i když zrovna nikdo nespí.",
+      "counter": "Místo polštáře si vezme deku a pohovka zabere víc místa."
+    },
+    {
       "key": "tříměsíční okno (= období)",
       "rx": "\\b(?:(?:tří|dvou|čtyř|šesti)?měsíční|(?:dvou|čtyř)?týdenní|(?:led|ún|břez|dub|květ|červ|srp|zář|říj|listopad|prosin)\\w*ov[éáý]\\w*|prosincov\\w+)\\s+ok(?:no|na|nu|nem|en|nech)\\b",
       "label": "tříměsíční okno (= období) (a three-month window)",
@@ -1509,6 +1530,13 @@
       "label": "otevřená závada (= nevyřešená) (open issue)",
       "probe": "Je to nejstarší otevřená závada.",
       "counter": "Zůstává otevřená otázka, kdo závadu opraví."
+    },
+    {
+      "key": "investovat jako anděl",
+      "rx": "\\binvest(ov\\w+|uj\\w+) jako (business |byznys )?and[ěě]l",
+      "label": "investovat jako anděl (invest as an angel)",
+      "probe": "Potom investoval jako anděl do deseti startupů.",
+      "counter": "Jako andělský investor podpořil deset startupů."
     }
   ],
   "generic": {
