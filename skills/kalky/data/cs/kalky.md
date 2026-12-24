@@ -447,4 +447,6 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „investovat jako anděl" (z „invest as an angel") → **„jako andělský investor podpořil (startupy)"**
 
+- „obchod na to upozorňuje sám" (z „the shop itself warns about it") → **„upozorňuje na to i obchod; „sám“ vypustit"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.

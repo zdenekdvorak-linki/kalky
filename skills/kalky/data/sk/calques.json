@@ -277,6 +277,13 @@
       "label": "investovať ako anjel (invest as an angel)",
       "probe": "Potom investoval ako biznis anjel do desiatich startupov.",
       "counter": "Ako anjelský investor podporil desať startupov."
+    },
+    {
+      "key": "obchod na to upozorňuje sám",
+      "rx": "\\b(?:upozorňuj[eú]|uvádza|píše|priznáva|hovorí|varuje)\\s+(?:to\\s+)?(?:sám|sama|samo|sami|samy)(?=\\s*[.,;:!?])",
+      "label": "obchod na to upozorňuje sám (the shop itself warns about it)",
+      "probe": "Český obchod Smarty na to pri okuliaroch Meta upozorňuje sám.",
+      "counter": "Snímač pošle upozornenie sám a svetlo zhasne samo."
     }
   ],
   "generic": {

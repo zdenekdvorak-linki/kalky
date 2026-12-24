@@ -99,4 +99,6 @@ Slovo znie v angličtine aj slovenčine podobne, ale znamená niečo iné. Doslo
 
 - „investovať ako anjel" (z „invest as an angel") → **„ako anjelský investor podporil (startupy)"**
 
+- „obchod na to upozorňuje sám" (z „the shop itself warns about it") → **„upozorňuje na to aj obchod; „sám“ vypustiť"**
+
 Zoznam doplňuj, jakmile na další kalk narazíš.
