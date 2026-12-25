@@ -1544,6 +1544,27 @@
       "label": "obchod na to upozorňuje sám (the shop itself warns about it)",
       "probe": "Obchod Smarty na to u brýlí Meta upozorňuje sám.",
       "counter": "Čidlo pošle upozornění samo a světlo zhasne samo."
+    },
+    {
+      "key": "překlad by poptávku minul",
+      "rx": "\\b(?:poptávk[uy]|příležitost|zákazník[yů]?)\\s+(?:by\\s+)?(?:minul[aoy]?|mine|míjí)\\b",
+      "label": "překlad by poptávku minul (would miss part of the demand)",
+      "probe": "Doslovný překlad by část poptávky minul.",
+      "counter": "Zákazníky minulý týden zaujala nová řada nožů."
+    },
+    {
+      "key": "měřit výsledek proti Německu",
+      "rx": "\\bměř(?:it|ím|íme|í|te|il[aiy]?)\\b(?!\\s+síl)[^.!?]{0,30}\\bproti\\b",
+      "label": "měřit výsledek proti Německu (measure the result against Germany)",
+      "probe": "Měřit výsledek proti Německu.",
+      "counter": "Měřím tlak v potrubí, protirázový ventil je zavřený."
+    },
+    {
+      "key": "web mluví česky",
+      "rx": "\\b(?:web|e-shop|stránka|aplikace)\\s+(?:\\w+\\s+){0,2}(?:ne)?mluví\\s+(?:česky|slovensky|anglicky|německy|polsky|francouzsky)\\b",
+      "label": "web mluví česky (the website speaks Czech)",
+      "probe": "Web dnes mluví česky, anglicky a německy.",
+      "counter": "Na webu je video, ve kterém technik mluví česky."
     }
   ],
   "generic": {

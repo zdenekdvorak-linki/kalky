@@ -449,4 +449,10 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „obchod na to upozorňuje sám" (z „the shop itself warns about it") → **„upozorňuje na to i obchod; „sám“ vypustit"**
 
+- „překlad by poptávku minul" (z „would miss part of the demand") → **„přijdete o část poptávky"**
+
+- „měřit výsledek proti Německu" (z „measure the result against Germany") → **„porovnávat výsledek s Německem"**
+
+- „web mluví česky" (z „the website speaks Czech") → **„web je v češtině; web má českou verzi"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.
