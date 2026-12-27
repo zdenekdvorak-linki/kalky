@@ -1565,6 +1565,41 @@
       "label": "web mluví česky (the website speaks Czech)",
       "probe": "Web dnes mluví česky, anglicky a německy.",
       "counter": "Na webu je video, ve kterém technik mluví česky."
+    },
+    {
+      "key": "vede bydlení",
+      "rx": "\\bved(?:e|ou|l|la)\\s+(?:bydlení|módu|krásu|design)\\b",
+      "label": "vede bydlení (leads Home (at a company))",
+      "probe": "Craig Brown, který v britském Pinterestu vede bydlení.",
+      "counter": "Kurz vede designérka z Brna."
+    },
+    {
+      "key": "dodá humor",
+      "rx": "\\bdod(?:á|ají|ává|ávají|al|ala|alo)\\s+humor\\b",
+      "label": "dodá humor (adds humour to)",
+      "probe": "Váza ve tvaru ptáka jinak střídmému pokoji dodá humor.",
+      "counter": "K tomu dodal humornou historku."
+    },
+    {
+      "key": "má dostupnou podobu v…",
+      "rx": "\\bm(?:á|ají)\\b[^.]{0,30}\\bdostupnou (?:podobu|verzi) v\\b",
+      "label": "má dostupnou podobu v… (has an accessible version in clay)",
+      "probe": "Ručně nanášená omítka má v Česku dostupnou podobu v hlíně.",
+      "counter": "Aplikace má dostupnou verzi pro Android."
+    },
+    {
+      "key": "nedokonalosti, které přicházejí s věkem (o věcech)",
+      "rx": "\\bkter[éáý] přicház(?:ejí|í) s věkem\\b",
+      "label": "nedokonalosti, které přicházejí s věkem (o věcech) (imperfections that come with age)",
+      "probe": "Roste obliba nedokonalostí, které přicházejí s věkem.",
+      "counter": "Moudrost přichází s věkem."
+    },
+    {
+      "key": "krátké dny znamenají méně…",
+      "rx": "\\bdny znamenají (?:méně|míň|více|víc)\\b",
+      "label": "krátké dny znamenají méně… (short days mean less charge)",
+      "probe": "Krátké a pochmurné dny znamenají méně nabití.",
+      "counter": "Kratší dny znamenají konec sezony."
     }
   ],
   "generic": {

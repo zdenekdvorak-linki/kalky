@@ -455,4 +455,14 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „web mluví česky" (z „the website speaks Czech") → **„web je v češtině; web má českou verzi"**
 
+- „vede bydlení" (z „leads Home (at a company)") → **„má na starosti bydlení"**
+
+- „dodá humor" (z „adds humour to") → **„vnese trochu vtipu / odlehčí"**
+
+- „má dostupnou podobu v…" (z „has an accessible version in clay") → **„seženete jako hliněnou; koupíte i hliněnou"**
+
+- „nedokonalosti, které přicházejí s věkem (o věcech)" (z „imperfections that come with age") → **„nedokonalosti, které na věcech zanechá čas"**
+
+- „krátké dny znamenají méně…" (z „short days mean less charge") → **„za krátkých dnů se baterie nabijí méně"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.
