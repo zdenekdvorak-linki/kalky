@@ -465,4 +465,8 @@ Nepřekládej anglické vazby doslova. Kalk zní česky nepřirozeně, i když j
 
 - „krátké dny znamenají méně…" (z „short days mean less charge") → **„za krátkých dnů se baterie nabijí méně"**
 
+- „neopěvovaný hrdina" (z „unsung hero") → **„nedoceněný, přehlížený"**
+
+- „pokoj působí rušně" (z „the room feels busy") → **„působí přeplněně, zahlceně"**
+
 Seznam doplňuj, jakmile na další kalk narazíš.

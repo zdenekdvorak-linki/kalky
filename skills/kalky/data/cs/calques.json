@@ -1600,6 +1600,20 @@
       "label": "krátké dny znamenají méně… (short days mean less charge)",
       "probe": "Krátké a pochmurné dny znamenají méně nabití.",
       "counter": "Kratší dny znamenají konec sezony."
+    },
+    {
+      "key": "neopěvovaný hrdina",
+      "rx": "neopěvovan\\w* hrdin\\w*",
+      "label": "neopěvovaný hrdina (unsung hero)",
+      "probe": "Prázdné místo je neopěvovaný hrdina interiérového designu.",
+      "counter": "Prázdné místo je nedoceněná součást interiérového designu."
+    },
+    {
+      "key": "pokoj působí rušně",
+      "rx": "(?:pokoj|místnost|interiér|obývák)\\w* působí rušně",
+      "label": "pokoj působí rušně (the room feels busy)",
+      "probe": "Podle ní pokoj působí rušně.",
+      "counter": "Ulice pod okny působí rušně."
     }
   ],
   "generic": {
